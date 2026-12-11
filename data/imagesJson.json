@@ -1,5 +1,35 @@
 [
   {
+    "featuredUrl": "/zimmermann/IMG1.jpg",
+    "name": "Zimmermann",
+    "desc": "A modern and luxury fashion retailer known for its sophisticated designs located in Nashville, TN, featuring sleek design elements, customer-friendly spaces, and advanced technology for an enhanced shopping experience.",
+    "category": "Retail",
+    "location": "Nashville, TN",
+    "year": "2026",
+    "alt": "Image of the Zimmerman Retail Store in Nashville, TN.",
+    "url": "/gallery/zimmermann",
+    "imgs": [
+      { "id": 1, "url": "/zimmermann/IMG1.jpg" },
+      { "id": 2, "url": "/zimmermann/IMG2.jpg" },
+      { "id": 3, "url": "/zimmermann/IMG3.jpg" },
+      { "id": 4, "url": "/zimmermann/IMG4.jpg" },
+      { "id": 5, "url": "/zimmermann/IMG5.jpg" },
+      { "id": 6, "url": "/zimmermann/IMG6.jpg" }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "url": "/zimmermann/videos/VID1.MP4",
+        "alt": "Video showcasing the interior of the Zimmermann Retail Store in Nashville, TN."
+      },
+      {
+        "id": 2,
+        "url": "/zimmermann/videos/VID2.MP4",
+        "alt": "Another video showcasing the interior of the Zimmermann Retail Store in Nashville, TN."
+      }
+    ]
+  },
+  {
     "featuredUrl": "/station-pizzeria/IMG3.jpg",
     "name": "Station Pizzeria",
     "desc": "Station Pizzeria is a modern, family-friendly pizzeria known for its handcrafted pizzas and welcoming dining atmosphere.",
