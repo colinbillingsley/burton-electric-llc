@@ -11,6 +11,12 @@ type ProjectImageType = { src: string; title: string; description: string }[];
 
 const projectImages: ProjectImageType = [
   {
+    src: "/zimmermann/IMG1.jpg",
+    title: "Zimmermann",
+    description:
+      "A modern and luxury fashion retailer known for its sophisticated designs located in Nashville, TN, featuring sleek design elements, customer-friendly spaces, and advanced technology for an enhanced shopping experience.",
+  },
+  {
     src: "/station-pizzeria/IMG3.jpg",
     title: "Station Pizzeria",
     description:
