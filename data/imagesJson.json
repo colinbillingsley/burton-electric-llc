@@ -19,12 +19,12 @@
     "videos": [
       {
         "id": 1,
-        "url": "/zimmermann/videos/VID1.MP4",
+        "url": "/zimmermann/videos/VID1.mp4",
         "alt": "Video showcasing the interior of the Zimmermann Retail Store in Nashville, TN."
       },
       {
         "id": 2,
-        "url": "/zimmermann/videos/VID2.MP4",
+        "url": "/zimmermann/videos/VID2.mp4",
         "alt": "Another video showcasing the interior of the Zimmermann Retail Store in Nashville, TN."
       }
     ]
